@@ -54,7 +54,7 @@ blockquote{margin:0;font-size:18px}cite{display:block;margin-top:10px;font-style
 @media(max-width:820px){.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
 @media(max-width:520px){.row ul{columns:1}nav{gap:0 18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-h1{max-width:15ch}
+h1{max-width:17ch}
 .row h3 a{text-underline-offset:5px;text-decoration-thickness:2px}
 .sub{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:center;padding-block:24px 60px}
 .sub h1{max-width:18ch}.sub p{margin:18px 0 26px;font-size:19px}.sub img{display:block;width:100%;height:auto;border-radius:6px}

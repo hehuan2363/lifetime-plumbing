@@ -7,7 +7,7 @@ NAME, TEL, SHOW = "Lifetime Plumbing and Heating", "+14168181962", "416-818-1962
 MAPS = "https://maps.app.goo.gl/YXmD6u3uJSffBKck6"
 ROOT = pathlib.Path(__file__).parent
 ID = BASE + "#business"
-BUSINESS = {"@type": "Plumber", "@id": ID, "name": NAME, "url": BASE, "telephone": TEL,
+BUSINESS = {"@type": ["Plumber", "HVACBusiness"], "@id": ID, "name": NAME, "url": BASE, "telephone": TEL,
   "image": BASE + "images/share.jpg", "logo": BASE + "images/logo.png",
   "address": {"@type": "PostalAddress", "streetAddress": "9109 Ninth Line", "addressLocality": "Georgetown", "addressRegion": "ON", "postalCode": "L0P 1K0", "addressCountry": "CA"},
   "geo": {"@type": "GeoCoordinates", "latitude": 43.6107953, "longitude": -79.8488067}, "hasMap": MAPS,
@@ -101,8 +101,8 @@ def lst(t):
     h, tag, items = t
     return f'<section><h2>{h}</h2><{tag}>' + "".join(f"<li>{i}</li>" for i in items) + f"</{tag}></section>"
 
-(ROOT/"index.html").write_text(head("Plumber in Halton Hills, Georgetown & Acton | Lifetime Plumbing",
-  "Plumbing, drains, gas lines and heating in Georgetown, Acton and Milton. Open 24 hours, 5.0 stars from 72 Google reviews. Call 416-818-1962.", BASE, "",
+(ROOT/"index.html").write_text(head("HVAC & Plumber in Halton Hills, Georgetown | Lifetime Plumbing",
+  "HVAC, plumbing, drains, gas lines and heating in Georgetown, Acton and Milton. Open 24 hours, 5.0 stars from 72 Google reviews. Call 416-818-1962.", BASE, "",
   [BUSINESS, {"@type":"WebSite","name":NAME,"url":BASE,"publisher":{"@id":ID}}]) + (ROOT/"src/home.html").read_text() + foot("") + '<script src="house.js" defer></script></body></html>\n')
 for p in PAGES:
     url = BASE + p["slug"] + "/"
