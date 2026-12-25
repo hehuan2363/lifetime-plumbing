@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hehuan2363.github.io/lifetime-plumbing/sitemap.xml
